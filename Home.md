@@ -2,7 +2,7 @@
 
 You can find an introduction guide to how to use the tools in the Getting Started page.
 
-**Guice-behave** can be used for 2 type of testing, _BDD_ and _TDD_.
+**Guice-behave** can be used for 2 type of testing style: BDD and TDD.
 
 You can use them depending on the annotation over the test class: `@StoryRunner` and `@TestRunner`.
 
