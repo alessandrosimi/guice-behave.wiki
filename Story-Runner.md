@@ -37,7 +37,7 @@ All the not private (public and package) test methods running during the test ar
 
 Guice-Behave uses the generic [Slf4j](http://www.slf4j.org/) logger, therefore to log something it is necessary to add one of its implementations (see the [documentation](http://www.slf4j.org/manual.html) for more details or look the section Logging below).
 
-# The translation =
+# The translation
 
 The translation of the method use following simple rules:
 1. Camel case rule: add a space in front of each upper case character (not preceded by underscore `_`).
