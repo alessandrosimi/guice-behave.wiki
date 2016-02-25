@@ -1,6 +1,6 @@
 # Introduction
 The `TestRunner` runs the test into the Google Guice context defined by the modules into the `Modules` annotation.
-```
+```java
 @RunWith(TestRunner.class) @Modules(MyModule.class)
 public class MyTest {
   @Inject private MyClass myClass;
@@ -26,7 +26,7 @@ The other two vantages are the re-usability of mocks because are defined into th
 # Test Interceptor
 
 It is possible to define generic test interceptors that execute code before the test creation or before and after the test.
-```
+```java
 public class MyInterceptor extends TestInterceptor {
   public void beforeClassCreation(Class<?> classToRun) {
     ...
@@ -40,11 +40,11 @@ public class MyInterceptor extends TestInterceptor {
 }
 ```
 The interceptor can be add to the test creating a Google Guice module that extends `AbstractTestModule`.
-```
+```java
 public class MyModule extends AbstractTestModule {
   public void configureTest() {
     bindTestInterceptor(MyInterceptor.class);
   }
 }
 ```
-The interceptor is create by Guice so it is possible to inject dependencies into and also it is possible to bind it in a singleton scope.
+The interceptor is created by Guice so it is possible to inject dependencies into and also it is possible to bind it in a singleton scope.
