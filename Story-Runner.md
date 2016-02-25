@@ -4,7 +4,7 @@ Guice-Bahave uses the `Story` annotation to mark the test as behavioural test. T
 
 The first way to do that is making the test readable converting the name of the methods in text.
 
-```
+```java
 @RunWith(StoryRunner.class) @Modules(MyModule.class)
 public class MyStoryTest {
   @Story
@@ -54,7 +54,7 @@ The method called by the test can represent an unsuccessful case to test, for ex
 
 In order to test this case Guice Behave introduces the `@Exception` annotation.
 
-```
+```java
 @RunWith(StoryRunner.class) @Modules(MyModule.class)
 public class MyStoryTest {
   @Story
